@@ -1,6 +1,6 @@
 # Countable Boolean algebras are faithfully Borel complete
 
-This project formalizes the main result of *Boolean algebras are faithfully Borel complete*, by David Gonzalez, Matthew Harrison-Trainor, Antonio Montalbán, and Pierre Simon. The proof uses Lean 4.36.0 and its standard library. [Manuscript](argument.txt)
+This project formalizes the main result of *Boolean algebras are faithfully Borel complete*, by David Gonzalez, Matthew Harrison-Trainor, Antonio Montalbán, and Pierre Simon. The proof uses Lean 4.36.0 and its standard library. [Manuscript](BooleanAlgebrasFaithfullyBorelComplete.pdf)
 
 ## The theorem
 
