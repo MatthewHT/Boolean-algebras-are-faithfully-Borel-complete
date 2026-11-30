@@ -1,0 +1,1059 @@
+PAGE 1
+Boolean algebras are faithfully Borel complete
+David Gonzalez, Matthew Harrison-Trainor,
+Antonio Montalb´ an, and Pierre Simon
+November 30, 2026
+Abstract
+We show that Boolean algebras are faithfully Borel complete. As a consequence:
+(a) infinitary Vaught’s conjecture is false for Boolean algebras; (b) Boolean algebras
+have unbounded Scott spectral gaps, and (c) there is a Borel class of Boolean algebras
+on which isomorphism fails the Glimm-Effros dichotomy.
+1 Introduction
+While the continuum hypothesis is independent from ZFC, it is true for all Borel sets, it is
+true for sufficiently nice (e.g., analytic) sets. Silver [Sil80] showed that for any co-analytic
+equivalence relation has either at most countably-many classes or continuum-many classes
+(in fact, a perfect set). On the other hand, there are analytic equivalence relations which
+haveℵ 1 classes.
+Given a theoryTof first-order logic, the equivalence relation of isomorphism is an analytic
+equivalence relation on the space of countable models. Vaught conjectured that neverthe-
+less there are countably-many or continuum-many countable models up to isomorphism.
+Morley [Mor70] showed that there are either countably-many,ℵ 1-many, or continuum-many.
+Vaught’s conjecture has been proved forω-stable theories [SHM84] and superstable theories
+of finite rank [Bue08]. Vaught’s conjecture for first-order theories is also easily verified for
+Boolean algebras [Ive91, CG01].
+Many of the methods used to study Vaught’s conjecture come from infinitary logic. Thus
+it is natural to extend Vaught’s conjecture to the infinitary logicL ω1ω. Infinitary Vaught’s
+conjecture states that every sentenceφof infinitary logic has either countably-many or
+continuum-many countable models. Steel [Ste78] proved infinitary Vaught’s conjecture for
+linear orders and trees. In this paper, we consider the question of infinitary Vaught’s con-
+jecture for Boolean algebras. This is a natural case to consider as in many ways Boolean
+algebras behave similarly to linear orders, and so one might hope to extend Steel’s arguments
+to Boolean algebras. However, we show that this is not true: infinitary Vaught’s conjecture
+is false for Boolean algebras.
+The strategy that was followed will be described in more detail in the subsequence sec-
+tions. To summarize, rather than attack Vaught’s conjecture for Boolean algebras directly,
+1
+PAGE 2
+we could instead consider the question of whether Boolean algebras are faithfully Borel com-
+plete. If not, then hopefully we would learn some new ideas to prove Vaught’s conjecture.
+On the other hand, if we show that Boolean algebras are faithfully Borel complete, then this
+implies that infinitary Vaught’s conjecture for Boolean algebras is true if and only if the full
+infinitary Vaught’s conjecture is true.
+Theorem 1.1.Boolean algebras are faithfully Borel complete.
+As it turns out, not long before this work was completed, Ackerman, Freer, and Knight
+[AFK26] announced a counterexample to Vaught’s conjecture.
+Corollary 1.2.Infinitary Vaught’s conjecture is false for Boolean algebras.
+The remainder of the introduction provides some history of the problem, including several
+results which, while not directly used in this paper, describe the history of the author’s
+thoughts about this problem and motivate the form that the final argument takes. We
+plan to write up these notes in a later companion article. We also highlight, for the reader
+interested purely in Boolean algebras, Theorem 1.18 which is a strengthening of Ketonen’s
+theorem.
+1.1 Vaught’s conjecture for linear orders and trees
+Rubin [Rub74] and Steel [Ste78] verified that Vaught’s conjecture is true for linear orders
+and trees.
+Theorem 1.3(Steel [Ste78]).Vaught’s conjecture is true for linear orders and, more gen-
+erally, trees.
+By a tree, Steel means a partial order such that the set of predecessors of any element is
+linearly ordered. We will reserve the termsimple treefor a rooted, acyclic graph, i.e., a tree
+in which each element has a unique parent.
+More recently, Gonzalez and Montalb´ an introduced the a strengthening of Vaught’s con-
+jecture, called theω-Vaught’s conjecture, and proved that it is true for linear orders.
+Theorem 1.4(Gonzalez and Montalb´ an [GM23]).ω-Vaught’s conjecture is true for linear
+orders. Ifα < ω1 andφis aΠ α sentence in the order language implying the axioms of linear
+orders, then either:
+(1)φhas at most countably many countable models up to isomorphism, all of parameterized
+Scott rank belowα+ω, or
+(2)φhas uncountably many countable models with pairwise distinctΠ α+ω theories.
+The key idea in both of these arguments is to deconstruct the linear order into subinter-
+vals, and understand how the Scott ranks of these subintervals interact, e.g., how the Scott
+rank ofAandBrelates to the Scott rank ofA+BandA+ 1 +B, and how the Scott ranks
+ofA i relate to the Scott rank of ∑︁i<ω Ai. For example, Gonzalez and Montalb´ an [GM23,
+Corollary 19] show that the Scott rank of ∑︁i<ω Ai is ... GivenA |=φ, a subinterval ofAof
+high enough Scott rank can be swapped out for a non-isomorphic interval to obtainB |=φ.
+If one does this carefully, one can construct many non-isomorphic models.
+2
+PAGE 3
+1.2 Rank one sum and Ketonen’s theorem
+In Boolean algebras, the corresponding construction to the sum of linear orders is a 1-point
+sum of Boolean algebras. Given algebrasB i, it is perhaps easiest to think of the 1-point
+sum in terms of the Stone dualsX i. The 1-point sum of theB i is the Boolean algebra of
+the 1-point compactification of theX i. In terms of Boolean algebras, the 1-point sum is the
+subalgebra of the product ∏︁i<ω Bi consisting of all sequences that are eventually 0 or 1. We
+write ∑︁∗i<ω Bi for the 1-point sum.
+Recall that for linear orders, we can bound the Scott rank of the sum of linear orders in
+terms of the Scott ranks of the orders invovled. Montalb´ an and Simon showed that this is
+not true for 1-point sums of Boolean algebras.
+Theorem 1.5(Montalb´ an and Simon [MS17, GM23]).For eachα < ω 1 there are Boolean
+algebras(B n)n∈ω of Scott rank< ω 2 such that ∑︁ Bn has Scott rankα.
+The algebras involved are ... which must satisfy the relations ... Then the 1-point sum is∑︁∗ .... It is not obvious that one can find such algebras. One can obtain such algebras from
+the following powerful theorem of Ketonen.
+Theorem 1.6(Ketonen [Ket78]).Every countable commutative semigroup embeds into the
+semigroup of Boolean algebras under direct product.
+Ketonen proved this theorem in part to resolve a problem of Tarski by showing that there
+is a Boolean algebraBsuch thatB 2 ≇BbutB 3 ∼= B. Ketonen remarks that these algebras
+are, in his terminology, depth 4. One can also check that they all have Scott rank< ω2. One
+of the main ingredients in this paper is a strengthening of this theorem, given in Theorem
+1.18.
+Montalb´ an and Simon also showed that the general situation of 1-point sums is unavoid-
+able when studying Vaught’s conjecture for Boolean algebras.
+Theorem 1.7(Montalb´ an and Simon [MS17, GM23]).If there is a counterexample to
+Vaught’s conjecture for Boolean algebras, there is a counterexample which is a 1-point sum.
+Thus, if we are showing that Boolean algebras are faithfully Borel complete, it makes
+sense to restrict out attention to 1-point sums. Neither Theorem 1.5 or 1.7 are used directly
+as ingredients in this paper, but they are vital guideposts along the way.
+1.3 Borel reducibility
+In their seminal paper [FS89], Friedman and Stanley introduced the Borel reducibility theory
+for classes of countable structures.
+Definition 1.8(Friedman and Stanley [FS89]).LetKandLbe isomorphism-invariant
+Borel classes of structures with domainN. ABorel reductionfromKtoLis a Borel map
+Φ :K→Lsuch that, for allA,B ∈K,
+A ∼= B ⇐ ⇒Φ(A) ∼= Φ(B).
+If such a map exists,KisBorel reducibletoL. The classLisBorel completeif every such
+Kis Borel reducible toL.
+3
+PAGE 4
+If a class of structures is Borel complete, this means that isomorphism in that class
+of structures is as complicated as isomorphism on any class of structures. Friedman and
+Stanley showed that graphs, linear orders, trees, and many other classes of structures are
+Borel complete. For a class to be Borel complete, it suffices to show that there is a Borel
+reduction from the class of graphs to that class. Recently, Paolini and Shelah [PS24] and
+Laskowski and Ulrich [LU26] have published arguments showing that torsion-free abelian
+groups are Borel complete. It has been known for some time that Boolean algebras are Borel
+complete.
+Theorem 1.9(Camerlo and Gao [CG01]).Boolean algebras are Borel complete.
+Friedman and Stanley also introduced a strengthening which is now called being faithfully
+Borel complete. Many Borel complete classes, such as torsion-free abelian groups [PS25],
+fields [MPSS18], and graphs [FS89,?] are faithfully Borel complete. Usually this is because
+the usual Borel reduction is a Borel equivalence of categories [MPSS18, e.g., Theorems 1.1–
+1.2], but a faithful Borel reduction might, in general, be weaker.
+Definition 1.10(Friedman and Stanley [FS89]).A Borel reduction Φ :K→Lisfaithfulif
+the isomorphism saturation of its range,
+{︁
+B ∈L:B ∼= Φ(A) for someA ∈K}︁,
+is Borel, or equivalently, if for all Borel setsA⊆Kthe saturation of the image ofA,
+{︁
+B ∈L:B ∼= Φ(A) for someA ∈A}︁,
+is Borel. The classLisfaithfully Borel completeif every isomorphism-invariant Borel class
+of countable structures admits a faithful Borel reduction toL.
+The arguments that some class is Borel complete usually fall into one of two forms. The
+first is to find an encoding of graphs in that class, e.g., in the argument that fields are Borel
+complete in [MPSS18], the vertices of the graph are encoded as solutions to one equation,
+and given two verticesaandb, whether there is an edge betweenaandbis encoded by
+whether the field includes a solution to another equation with parametersaandb. This the
+graph is interpretable within the structure. This results in a faithful Borel reduction. The
+way to show that a class is Borel complete is, given a graph, to form the tree of tuples of
+that graph (see [FS89, HTM22]) and then encode the tree of tuples. This is how the Borel
+completeness of linear orders and simple trees is proved, and does not result in a faithful
+Borel reduction. Essentially, this is because being the tree of tuples of some structure is not
+a Borel property [GK26].
+Gao showed that linear orders and simple trees are not faithfully Borel complete by
+showing that isomorphism satisfies a Glimm-Effros dichotomy—a strengthening of Vaught’s
+conjecture—which is not true for structures in general.
+Theorem 1.11(Gao [Gao01]).Linear orders and simple trees are not faithfully Borel com-
+plete.
+4
+PAGE 5
+Friedman and Stanley were explicitly thinking about Vaught’s conjecture when they
+introduced faithful Borel completeness. They point out that, since Vaught’s conjecture is
+true for linear orders and trees, one path to proving Vaught’s conjecture would be to show
+that they are faithfully Borel complete. Of course, as we now know, this is not the case.
+Now that we know that infinitary Vaught’s conjecture is false, the situation reverses: To
+show that infinitary Vaught’s conjecture fails for a class of structures, it suffices to show that
+that class is faithfully Borel complete.
+Question 1.12(Paolini, recorded in [GHT25]).Are Boolean algebras faithfully Borel com-
+plete?
+1.4 Scott spectral gaps
+Montalb´ an had asked whether a Π2 theory must have a model of Scott rank at most 2.
+Surprisingly, Harrison-Trainor [HT18] showed that this is not the case.
+Theorem 1.13(Harrison-Trainor [HT18]).For everyα < ω 1 there is a satisfiableΠ 2 sen-
+tenceTsuch that every countableA |=TsatisfiesSR(A)≥α.
+We say that anL ω1,ω sentenceT(which we think of as defining a Borel class of structures)
+hasbounded Scott spectral gapsif there is a functionD:ω 1 →ω 1 such that, for every
+α < ω1, every satisfiable Πα extensionT ′ ofThas a countable modelAwith SR(A)≤D(α).
+Otherwise,Thasunbounded Scott spectral gaps. What is the behaviour of natural classes of
+structures? Gonzalez and Harrison-Trainor showed that linear orders have bounded Scott
+spectral gaps.
+Theorem 1.14(Gonzalez and Harrison-Trainor [GHT25]).Every satisfiableΠ α sentenceT
+of linear orders has a countable linear orderB |=Twith aΠ α+4 Scott sentence. In particular,
+SR(B)≤α+ 3.
+Soon after, Harrison-Trainor and Kim [HTK26] showed that simple trees have bounded
+Scott spectral gaps.
+Theorem 1.15(Harrison-Trainor and Kim [HTK26]).Every satisfiableΠ α sentenceφof
+simple trees, in the language of the root and parent relation, has a countable treeA |=φwith
+aΠ α+3 Scott sentence. In particular,SR(A)≤α+ 2.
+Having unbounded Scott spectral gaps is preserved upwards under faithful Borel re-
+ducibility.
+Theorem 1.16(Gonzalez and Harrison-Trainor [GHT25]).LetSandTbeL ω1,ω sentences,
+possibly in different languages. If there is a faithful Borel embeddingΦ : Mod(T)→Mod(S),
+then unbounded Scott spectral gaps forTimply unbounded Scott spectral gaps forS. In
+particular, every faithfully Borel complete class has unbounded Scott spectral gaps.
+Thus any class of structures which is faithfully Borel complete has unbounded Scott
+spectral gaps, and so linear orders and trees are not faithfully Borel complete. This had
+already been shown by Gao [Gao01], but Gao’s argument required proving a strengthening
+5
+PAGE 6
+of Vaught’s conjecture for linear orders and trees, whereas the question of the boundedness
+of Scott spectral gaps is potentially independent.
+It is natural to ask whether Boolean algebras have bounded Scott spectral gaps. There
+are two mains facts about linear orders which are used in the argument that they have
+bounded Scott spectral gaps. The first is that the back-and-forth types of tuples in a linear
+order are determined by the back-and-forth types of the intervals they break the order up
+into. Something similar is true for Boolean algebras. The second is a theorem of Lindenbaum
+and Tarski [Tar56, Theorem 1.44] that for linear ordersKandLif, for eachn,nKis an
+initial segment ofLthenK+L ∼= L. It follows from Ketonen’s theorem [Ket78] that
+the corresponding fact is not true for Boolean algebras. Thus it is natural to ask whether
+Boolean algebras have bounded Scott spectral gaps. If they do, then Boolean algebras are not
+faithfully Borel complete. Gonzalez and Harrison-Trainor showed that they have unbounded
+Scott spectral gaps.
+Theorem 1.17.Boolean algebras have unbounded Scott spectral gaps. In particular, for
+eachα, there is aΠ ω+ω sentenceφsuch that all the models ofφhave Scott rank ??.
+In fact, the example of Montalb´ an and Simon in Theorem 1.5 is almost such an example,
+except that given the Boolean algebraBconstructed forα, instead of showing that there is
+one non-isomorphic algebraC≡ α B, we must show that every algebraC≡ α Bhas Scott
+rankα. This requires knowing more about the algebras out of whichBwas constructed, and
+in particular about how they embed into each other as subalgebras. Examining the proof of
+Ketonen’s theorem, all choices are made generically or freely, and so one would expect that
+of the resulting algebras,B b is only a subalgebra ofB a ifa=b+cfor some otherc, and
+Ba =B b +B c. This is in fact the case, though Ketonen’s proof is quite long and one must
+follow the correct threads all the way through the proof. This turns out to be one of the key
+ingredients in the argument that Boolean algebras are faithfully Borel complete. We do not
+produce the proof of the unboundedness of Scott spectral gaps for Boolean algebras here as
+it follows from the faithful Borel completeness. We plan to write an independent exposition
+of this example as the ideas involved were an important part of of the process towards the
+results of this paper.
+The formal statement of this strenthening of Ketonen’s theorem is as follows. A monoid
+Mis conical if whenevera+b= 0,a=b= 0. This is equivalent to the condition that
+M ∗ =M− {0}is a subsemigroup ofM.
+Theorem 1.18.LetMbe a countable conical monoid. Then there are Boolean algebrasB m,
+form∈M, such that
+(1)B 0 is trivial andB a ⊕B b ∼= Ba+b.
+(2) IfB a ∼= Bb, thena=b.
+(3) IfB b ∼= Ba ⊕Dfor some algebraD, then there is at∈Mand a Boolean algebraD
+such thata+t=b,B t ∼= D⊕E, andB s ⊕E ∼= Bs for alls∈M. In particular,
+D⊕B s ∼= Bs+t for everys∈M.
+6
+PAGE 7
+1.5 Outline of the construction
+2 A rigid Ketonen construction
+Theorem 2.1.LetMbe a countable commutative conical monoid. Then there are countable
+Boolean algebrasB m, form∈M, such that
+(1)B 0 is trivial andB a ⊕B b ∼= Ba+b.
+(2) IfB a ∼= Bb, thena=b.
+(3) IfB b ∼= Ba ⊕Dfor some algebraD, then there is at∈Mand a Boolean algebraE
+such thata+t=b,B t ∼= D⊕E, andB s ⊕E ∼= Bs for alls∈M,s̸= 0. In particular,
+D⊕B s ∼= Bs+t for everys∈M,s̸= 0.
+In (3), it is not necessarily the case thatD ∼= Bt. But there is someEsuch that
+D⊕E ∼= Bt andEis absorbed by all the relevant algebras, i.e.,B s ∼= Bs ⊕Efor every
+nonzeros∈M. By an m-monoid homomorphism we mean a homomorphism of monoids
+Φ :M→Nsuch that Φ(a) = 0 N if and only ifa= 0 M .
+2.1 Cantor-Bendixson analysis and associated invariants
+By Stone duality, we can associate countable Boolean algebras with Stone spaces. Since we
+are interested in countable Boolean algebras, the corresponding objects are metrizable Stone
+spaces. LetCbe Cantor space and letFbe the countable free Boolean algebra which is the
+Stone dual ofC; we can identify elements ofFwith clopen sets inC.
+It is easier to think of the Cantor-Bendixson analysis as taking place on the Stone space,
+though everything can be transferred to the Boolean algebra. LetXbe a metrizable Stone
+space. Recall that we define the Cantor-Bendixson derivatives ofXby
+X (0) =X,X (ξ+1) = (X (ξ))′, and forηa limit ordinalX (η) = ⋂︂
+ξ<η
+X (ξ).
+There is some leastν=ν(X) such thatX (ν) =X (ν+1). This is the first invariant ofX. Let
+K(X) =X (ν) be the perfect kernel ofX. EitherK(X) is empty (in which case we say that
+Xis scattered) or homeomorphic to Cantor space. The scattered Stone spaces correspond
+to the superatomic Boolean algebras.
+A second invariantλ=λ(X) is the leastλsuch thatX (λ) −K(X) is compact. The way
+to think of this is that an element ofXnot in the perfect kernel can be assigned a Cantor-
+Bendixson rank measuring when it disappears in the Cantor-Bendixson process. It might be
+that there are elements of high Cantor-Bendixson rank, but they do not form any sequences
+converging to the perfect kernel. The invariantλ(X) measures the Cantor-Bendixson rank
+of scattered points that do limit to the perfect kernel. We have 0≤λ(X)≤ν(X)< ω 1.
+Ifλ(X)< ν(X), thenν(X) is a successor ordinalν(X) =µ+ 1, andX (µ) −K(X) is
+finite. Ifλ(X)< ν(X), letn(X) =|X (µ) −K(X)|. Ifλ(X) =ν(X), letn=−∞. For
+example, if non-emptyXis scattered, then it is homeomorphic to a successor ordinal with
+the order topology. IfXis homeomorphic toω+ω+ 1, thenn= 2,λ= 0, andν= 2. These
+invariants behave as follows under sums.
+7
+PAGE 8
+Proposition 2.2(Proposition 1.6.1).IfX=Y⊔Zis a disjoint union of metrizable Boolean
+spaces, then
+(1)ν(X) = max(ν(Y), ν(Z)),
+(2)λ(X) = max(λ(Y), λ(Z)),
+(3)K(X) =K(Y)⊔K(Z),
+(4) ifν(Y)< ν(Z), thenn(X) =n(Z),
+(5) ifν(Y) =ν(Z), thenn(X) =n(Y) +n(Z).
+For eachp∈K(X), we can measure the Cantor-Bendixson rank of the scattered elements
+limiting top. This yields a rank functionr X :K(X)→ω 1 forX, defined by
+rX(p) = min(ξ:p /∈(X (ξ) −K(X)) −).
+IfK(X) =∅, thenr X is the empty map.
+Proposition 2.3(Proposition 1.9.2).IfYis a clopen subset ofX, thenr Y =r X ↾K(Y).
+Together with the invariants already defined, this gives a complete characterization of
+Stone spaces up to homeomorphisms of the perfect kernel.
+Theorem 2.4(Theorem 1.10.1).IfXandYare metrizable Boolean spaces, thenXis
+homeomorphic toYif and only ifν(X) =ν(Y),λ(X) =λ(Y),n(X) =n(Y), and there is
+a homeomorphismϕofK(X)toK(Y)such thatr X =r Y ◦ϕ.
+The rank function is upper semicontinuous andλ(X) = sup{r X(p) :p∈K(X)}. Any
+such rank function can be realized. We say that a non-empty Stone spaceXis uniform if
+ν(X) =λ(X).
+Theorem 2.5(Theorem 1.11.1).Ifr:C →ω 1 is an upper semicontinuous mapping then
+there is a uniform metrizable Stone spaceXsuch thatK(X) =Candr X =r(whence
+ν(X) =λ(X) = sup p∈C r(p)).
+The following remark follows from the uniqueness theorem above.
+Corollary 2.6(Corollary 2.1.4).IfXis uniform andYis scattered withν(Y)≤ν(X) =
+λ(X), thenX⊔Y ∼= X.
+All of these invariants can be transferred to Boolean algebras via Stone duality. We write,
+e.g.,λ(B),ν(B), etc., and say that a Boolean algebra is uniform if its corresponding Stone
+space is. LetBAbe the monoid of countable Boolean algebras under product, and letUBA
+be the submonoid of countable uniform Boolean algebras.
+8
+PAGE 9
+2.2 m-monoids
+An m-monoid (short for measure monoid) is a commutative monoidMwhose zero element
+is the unique invertible element. Equivalently,Mhas a commutative and associative binary
+operation + and an identity element 0 such that ifa+b= 0 thena=b= 0. A commutative
+monoidMis an m-monoid if and only ifM ∗ =M− {0}is a subsemigroup ofM. Any
+commutative semigroup can be embedded in an m-monoid by adjoining a new additive
+identity 0. By an m-monoid homomorphism we mean a homomorphism of monoids Φ :
+M→Nsuch that Φ(a) = 0 N if and only ifa= 0 M .
+Several particular monoids will be important. We will introduce fewer monoids than
+Pierce and Ketonen do to simplify the argument.
+Definition 2.7.N 0∗ is the commutative semigroup of mapsθ:ω+ 1→ω+ 1 satisfying one
+of the following conditions, where≡is the equivalence relation of equality almost everywhere.
+Let 0∗ be the constant function which is 0 on each input, and letω ∗ be the constant function
+which isωon each input.
+(1)θ≡0 ∗;
+(2)θ≡ω ∗ andθ(ω) =ω; or
+(3)θ(k)< ωfor almost allkand lim k→ω θ(k) =ω=θ(ω).
+Addition is defined componentwise: (θ+χ)(k) =θ(k) +χ(k) withω+k=k+ω=ωfor any
+k≤ω. Adjoin an additional element 0 (distinct from 0 ∗) as the additive identity to expand
+N 0∗ to an m-monoidN 0. Set 0≡0 ∗.
+Definition 2.8.Pis the m-monoid obtained fromN 0 by modding out by≡. Let [θ] =
+{χ∈ N0 :θ≡χ}be the equivalence class ofθ, and letP={[θ] :θ∈ N 0}. Define the
+addition operation onPcompatibly, so that [θ] + [χ] = [θ+χ].
+We have a quotient map Π 0 :N 0 → P.
+For any setX, letX <ω denote the set of all finite tuples fromX, including the empty
+tuple (). For an m-monoidM, the set of nonempty tuples fromMisM <ω − {()}. For
+a= (a 0, . . . , an−1) we denote by|a|the lengthnofa. We get a partial operation on
+M <ω − {()}defined componentwise for sequences of the same length by
+(a0, . . . , an−1) + (b0, . . . , bn−1) = (a0 +b 0, . . . , an−1 +b n−1).
+There is a mapT:M <ω − {()} →M, called the trace map, defined by
+T((a i)i<n) =
+∑︂
+i<n
+ai.
+This map satisfiesT(a+b) =T(a) +T(b). Also,T(a) = 0 if and only ifais a sequence of
+zeros.
+Givena= (a i)i<n andb= (b j)j<m inM <ω − {()}, we say thatais a refinement of
+b, and writea⪯b, if there is a mapλ:n→msuch thatb j = ∑︁λ(i)=j ai. This is
+reflexive and transitive. In particular, any permutation of the entries yields a refinement,
+and (a0, . . . , an−1) and (a0, . . . , an−1,0) are refinements of each other (writing 0 as the empty
+sum in one direction). Ifais a refinement ofb,T(a) =T(b).
+9
+PAGE 10
+Definition 2.9.Given an m-monoidM, we form the derived monoid ∆Mwhich is the set
+of all countably infinite subsetsαofM <ω − {()}satisfying the following three conditions.
+(1) Collection property (CP): Ifa∈αanda⪯bthenb∈α.
+(2) Refinement property (RP): If (a i)i<n and (bi)i<m are inα, then there is (c i,j)i<n,j<m in
+αsuch thata i = ∑︁j<m ci,j fori < nandb j = ∑︁i<n ci,j forj < m.
+(3) Splitting property (SP): If (a i)i<n ∈αanda 0 ∈M ∗, then there areb, c∈M ∗ such
+thata 0 =b+cand (b, c, a 1, . . . , an−1)∈α.
+Givenα, β∈∆(M), define
+α+β={a+b:a∈α,b∈β,|a|=|b|}.
+LetO={(0),(0,0),(0,0,0), . . .}.
+The CP implies thatα∈∆Mis closed under permutations of its sequences. Thus the
+SP applies to every coordinate. Also, if (a 0, . . . , an−1)∈αand (b 0, . . . , bm−1)∈β, then by
+the CP (a 0, . . . , an−1,0, . . . ,0)∈αand (0, . . . ,0, b0, . . . , bm−1)∈βso that
+(a0, . . . , an−1, b0, . . . , bm−1)∈α+β.
+We can extend the trace map to ∆M, definingT α=Tafor anya∈α. The RP implies
+that this is well-defined asTa=Tbfor anyaandb∈α.
+Proposition 2.10(1.13.2).IfMis an m-monoid, then(∆M,+, O)is an m-monoid and
+T: ∆M→Mis a morphism of m-monoids.
+In particular,T a= 0 if and only ifa=O.
+Definition 2.11.LetN 1 be the set of allα∈∆N 0 such that
+(1) if (χ i)i<n ∈α, (θ i)i<n ≡(χ i)i<n, and ∑︁i<n θi = ∑︁i<n χi then (θi)i<n ∈α;
+(2) if (θ, χ1, . . . , χn−1)∈αandθ̸≡0 then there areθ=ψ 0 +ψ 1 ∈ N0 withψ 0, ψ1 ̸≡0
+and (ψ0, ψ1, χ1, . . . , χn−1)∈α.
+Recall that the additive identity isO={(0),(0,0),(0,0,0), . . .}.
+Definition 2.12.LetP 1 be the derived monoid ∆P. LetQ 1 ={α∈ P1 :T α= [ω ∗]}.Q 1
+is a subsemigroup ofP 1 (but not a submonoid, as it does not contain the identity element).
+We can extend the quotient map Π 0 to a map Π 1 :N 1 → P1 by defining
+Π1α={([a i])i<n : (ai)i<n ∈α}={(Π 0(ai))i<n : (ai)i<n ∈α}.
+Proposition 2.13(Lemma 2.10.2 and Proposition 2.10.3).Π 1 is a monoid homomorphism
+N 1 → P1. It satisfies the following lifting condition: Ifα∈ P 1 andT α= Π 0bwithb∈ N 0,
+then there is a uniqueβ∈ N 1 such thatΠ 1(β) =αandT β=b.
+10
+PAGE 11
+Corollary 2.14(Corollary 2.10.4).There is a unique semigroup homomorphismΓ 1 :Q 1 →
+N 1 such thatΠ 1 ◦Γ 1 is the identity mapping ofQ 1 andTΓ 1α=ω ∗.
+IfMis an m-monoid andA∈∆ 2M, thenAsatisfies the strict hierarchy property (relative
+toM) if whenever (α, β 1, . . . , βm−1)∈Aand (a 0, . . . , an−1)∈α, there areα i ∈∆Msuch
+that (α 0, . . . , αn−1, β1, . . . , βm−1)∈Aand ∑︁i<n αi =α,T α i =a i for alli < n. We will
+usually omit the qualifiers “strict” and “relative toM” when referring to this property.
+Definition 2.15.LetN 2 be the set of allA∈∆N 1 that satisfy the hierarchy property and:
+(1) if (α 0, . . . , αn−1)∈Aandβ i ∈ N1 satisfy Π 1(βi) = Π 1(αi) fori < nand ∑︁i<n βi =∑︁
+i<n αi then (β0, . . . , βn−1)∈A;
+(2) if (α, β1, . . . , βn−1)∈Aand Π 1α̸= 0 then there areα=γ 0 +γ 1 inN 1 where Π1γ0 ̸= 0
+and Π1γ1 ̸= 0 and (γ 0, γ1, β1, . . . , βn−1)∈A.
+Definition 2.16.LetP 2 be the collection ofα∈∆P 1 satisfying the hierarchy property.
+LetQ 2 ={A∈ P2 :T A∈ Q1}={A∈ P 2 :T T A= [ω∗]}.Q 2 is a subsemigroup ofP 2
+(but not a submonoid, as it does not contain the identity element).
+We can extend the map Π 1 to a map Π 2 :N 2 → P2 by defining
+Π2A={(Π 1(αi))i<n : (αi)i<n ∈A}.
+Proposition 2.17(Lemma 2.11.4 and Proposition 2.11.5).Π 2 is a monoid homomorphism
+N 2 → P2. It satisfies the following lifting condition: IfA∈ P 2 andT A= Π 1βwithβ∈ N 1,
+then there is a uniqueB∈ N 2 such thatΠ 2(B) =AandT B=β.
+Corollary 2.18(Corollary 2.11.6).There is a unique semigroup homomorphismΓ 2 :Q 2 →
+N 2 such thatΠ 2 ◦Γ 2 is the identity mapping ofQ 2 andTΓ 2 = Γ1T.
+We have the following diagram which commutes.
+Q2 Γ2− − − → N2 Π2− − − → P2
+T
+⏐⏐↓ T⏐⏐↓ T⏐⏐↓
+Q1 Γ1− − − → N1 Π1− − − → P1
+T
+⏐⏐↓ T⏐⏐↓ T⏐⏐↓
+{[ω∗]} [ω∗]↦→ω∗− − − − − → N0 Π0− − − → P.
+2.3 Measures and constructing algebras
+Definition 2.19.LetMbe an m-monoid. AnM-measure on a Boolean algebraAis a map
+σ:A→Msuch that
+(1)σ(x∔y) =σ(x) +σ(y), and
+(2)σ(x) = 0 if and only ifx= 0.
+11
+PAGE 12
+LetM(M) be the set ofM-measures onF.
+AnN 2-measureσonFinduces the upper semicontinuous rank functionr:C →ω+ 1
+given by
+r(p) = min
+p∈x∈F
+sup{1 +ξ:ξ≤ω,(T T x)(ξ)>0}.
+Note that the correspondingλ= sup p r(p) is sup{ξ≤ω:T T σ(1)>0}.
+Given an m-monoidM, there is a mapδ:M→∆Mgiven byδ(a) ={(b i)i<n ∈
+M <ω − {()}: ∑︁i<n bi =a}. Though we will not use them directly, Lemma 2.2.3 and
+Proposition 2.2.4 of Pierce show thatδM={δ(a) :a∈M}is a submonoid of ∆M, and
+thatδis an isomorphism whose inverse is the traceTsatisfyingT δa=a.
+Proposition 2.20.LetMbe a locally countable submonoid ofN 2 such that
+(1)Mhas the refinement property, and
+(2) if(a i)i<n ∈α∈M, then there areα i ∈Msuch thatT α i =a i fori < n, and∑︁
+i<n αi =α.
+ThenM ∗ is isomorphic to a subsemigroup ofUBA. Fora∈M, letB a be the associated
+algebra. Ifa, b∈M 0 andB b ∼= Ba ⊕Dfor some algebraD, then there is at∈Mwith
+a+t=bandD ∼= Bt +SwhereSis superatomic.
+Proof.Givena∈Mwe will build anM-measureσ a on the free countable Boolean algebra
+Fand letB a be the uniform Boolean algebra determined by the corresponding ranking
+function. We setB 0 to be the trivial Boolean algebra. Fora̸= 0, begin withF 0 ={⊥,⊤}
+and setσ a(⊥) = 0 andσ a(⊤) =a. We extendσ a along an increasing sequence of finite
+subalgebrasF k whose union isF.
+We must satisfy the following requirements:
+(1) Ifσ a(x) =b, and (c i)i<n ∈δb, with allc i ̸= 0, then there arex=y 0 ∔y 1 ∔· · ·∔yn−1
+withσ a(yi) =c i.
+(2) Ifx=y 0 ∔y 1 ∔· · ·∔yn−1 then (σa(y0), . . . , σa(yn−1))∈δσ a(x).
+Givenσ a defined onF k satisfying (2), and an instance of (1), we will show how to extendσ a
+to a larger algebraF k+1 satisfying that instance of (1) and still satisfying (2). We will also
+show how, given somex∈ F, to extendσ a defined onF k to be defined onxas well.
+Suppose that we havex∈F k,σ a(x) =b, and (c i)i<n ∈δbwith allc i ̸= 0. LetF k
+haveℓatomsy 0, . . . , yℓ−1. Letx= ∑︁i∈I yi. ExpandF k to a finite algebraF k+1 ⊆ Fby
+splitting each atomy i withi∈Iinto a sum ofnatomsy i = ∑︁j<n zi,j of atoms. We have
+(σa(yi) :i∈I)∈δband (c i :i < n)∈δb. By the RP there is a common refinement
+{di,j :i∈I, j < n}such thatσ a(yi) = ∑︁j<n di,j andc j = ∑︁i∈I di,j. Putσ a(zi,j) =d i,j and
+extend this toF k+1. This is compatible withσ a onF k as it assigns the same values to the
+atoms ofF k. Puty ′j = ∑︁i∈I zi,j. We havex=y ′0 ∔· · ·∔y′n−1 andσ a(y′j) = ∑︁i∈I di,j =c j.
+The fact that (2) is satisfied follows from the way thatσ a was defined on the atoms and
+then extended. Ifx=y 0 ∔· · ·∔yn−1, then we can write eachy j as a sum of atoms ofF k+1.
+12
+PAGE 13
+Thenσ a(yj) is the sum of theσ a applied to these atoms, andσ a(x) is the sum of all of these.
+Thusσ a(x) = ∑︁i<n σa(yi), whence (σ a(yi))i<n ∈δσ a(x).
+Now suppose that we haveσ a defined onF k andx /∈F k. There is a finite Boolean
+algebraF k+1 extendingF k withx∈F k+1. Let (x i)i<n be the atoms ofF k, and for eachilet
+(yi,j)j<ℓi be the atoms ofF k+1 withx i = ∑︁j<ℓi yi,j. For eachi, by the splitting property in
+Definition 2.9, starting with (T σa(xi))∈σ a(xi) we can find (α i,j)j<ℓi ∈σ a(xi) with eachα i,j
+non-zero. By hypothesis (2) of Proposition 2.20, there areA i,j ∈Msuch thatT A i,j =α i,j
+and ∑︁j<ℓi Ai,j =σ a(xi). Putσ a(yi,j) =A i,j.
+Now we may constructB a by starting withF 0 and alternately extending to satisfy each
+instance of (1) and to ensure that ⋃︁ Fk =F. This yields anM-measure onF. Since
+σa(⊤) =a,r:C →ω+ 1 given by
+ra(p) = minp∈x∈F sup{1 +ξ:ξ≤ω,(T T x)(ξ)>0}
+is an upper semicontinuous rank function ofCandλ a = supp ra(p) = sup{ξ≤ω: (T T a)(ξ)>
+0}. LetB a be the uniform Boolean algebra obtained fromr a withν a =λ a andn=−∞.
+Ba is determined up to isomorphism byσ a modulo automorphisms ofF. We now argue for
+several facts abouta↦→B a to complete the argument.
+Claim1.Letb≤aand letx∈B a have labelb. ThenB a ↾x ∼= Bb.
+Proof.We use a back-and-forth argument to argue thatB a ↾x ∼= Bb. The general case
+is that we have finite subalgebrasC⊆B a ↾xandD⊆B b. Given some finite extension
+C ∗ ofCwe must find an extensionD ∗ ofD(and vice versa) which are isomorphic. Let
+x0, . . . , xn−1 be the atoms ofCandy 0, . . . , yn−1 the atoms ofD. Letx ∗i,j be the atoms ofC ∗
+and writex i = ∑︁j<ki x∗i,j. Leta i =σ(x i) anda i,j =σ(x ∗i,j). We havea i = ∑︁j<ki ai,j. So
+(ai,j)j<ki ∈δa i. Thus, by (1), there arey ∗i,j inB b withy i = ∑︁j<ki y∗i,j andσ(y ∗i,j) =a i,j. Let
+D∗ be generated by these. The reverse direction is similar.
+Claim2.Ifa̸= 0, thenB a ≇0, where0is the one-element Boolean algebra.
+Proof.B a has non-empty perfect kernel.
+Claim3.Ifa̸=bthenB a ≇B b.
+Proof.Sincea̸=b, there are (a i)∈awith (a i)/∈b. Thus, for any (b i)∈b, there is somei
+such thata i ̸=b i. For these, there are (c j)∈a i with (cj)/∈b i. Thus for any (d j)∈b i, there
+is somejsuch thatc j ̸=d j. Then there is somen < ωsuch thatc j(n)̸=d j(n). Follow this
+with a back-and-forth argument to show that they are different.
+Claim4.B a ⊕B b ∼= Ba+b.
+Proof.Letc=a+b. Then (a, b)∈δc. So there are complementary elementsx, ywith
+Bc ↾x ∼= Ba andB c ↾y ∼= Bb. ThenB c ∼= Ba ⊕B b.
+Claim5.For alla∈M,ν(B a)≤ω. If moreovera∈Γ 2(Q2), thenν(B a) =λ(B a) =ω.
+Proof.Fora= 0 the rank bound holds becauseB 0 is trivial. Fora̸= 0 we definedB a to be
+the uniform Boolean algebra obtained fromr a withν=λ=h(a). This is always at mostω.
+Ifa∈Γ 2(Q2), thenT T a=ω∗, and soν=λ=ω.
+13
+PAGE 14
+Claim6.IfB a ∼= C+D, then there areb, c∈Msuch thatC ∼= Bb ⊕C ′ andD ∼= Bc ⊕D ′
+whereC ′ andD ′ are superatomic withν(C ′)< ωandν(D ′)< ω.
+Proof.LetB a ∼= C+D. WriteX a =Y⊔Zfor the induced clopen partition of the Stone
+dual. We haveK(X a) =K(Y)⊔K(Z). There arex, y∈ F, the dual ofK(X a), such that
+F↾xandF↾yare the duals ofK(Y) andK(Z). Letb=σ a(x) andc=σ a(y). Then
+Bb andCshare the same invariantsλandr, and similarly forB c andD.B b andB c are
+uniform. We can apply Pierce’s Corollary 1.8.2 to splitCandDinto products of a uniform
+algebra and a superatomic (or trivial) algebra. By Theorem 2.4 the uniform parts must be
+isomorphic toB b andB c respectively, soC ∼= Bb +C ∗ andD ∼= Bc +D ∗. As subalgebras,
+ν(C ∗), ν(D∗)≤ν(B a)≤ω, but a nontrivial superatomic algebras must haveνa successor
+ordinal. Thusν(C ′)< ωandν(D ′)< ω.
+Claim7.Ifa∈M∩Γ 2(Q2) andCis superatomic of rank< ω, thenB a ∼= Ba ⊕C.
+Proof.Sinceν(B a) =λ(B a) =ω,ν(C)< ω, andCis superatomic, by Corollary 2.6 we have
+Ba +C ∼= Ba as they share the same invariants.
+2.4 Representing submonoids ofP 2
+Proposition 2.21(Proposition 2.12.1).LetNbe a countable submonoid ofP 2 such that
+(1)Nhas the refinement property;
+(2) if(α 0, α1)∈A∈N, thenA=A 0 +A 1 inNwhereT A 0 =α 0 andT A1 =α 1.
+ThenN∩ Q2 is isomorphic to a subsemigroup ofUBA.
+If M⊆ Q2 is a pure subsemigroup of N then, taking this isomorphism to be a↦→B a,
+we may moreover ensure that if Bb ∼= Ba ⊕D for some algebra D, then there is t∈N with
+a+t=b and D⊕B s ∼= Bt+s for every s̸= 0.
+Proof.LetN 1 ={B∈ N 2 : Π 2B∈N}. Then Pierce argues for the following facts.N 1
+is a countable submonoid ofN 2 and Γ 2 embedsN∩ Q 2 intoN ∗1 .N 1 has the refinement
+property and if (a i)i<n ∈α∈N 1, then there areα i ∈N 1 such thatT αi =a i fori < n, and∑︁
+i<n αi =α. Thus, by Proposition 2.20,N ∗1 is isomorphic to a subsemigroup ofUBA.
+Now, suppose that we haveM⊆ Q2 a pure subsemigroup ofN. Γ 2Mmay not be a pure
+subsemigroup ofN 1 ={B∈ N2 : Π2B∈N}, but it satisfies a related property.
+Claim1.IfA, B∈Γ 2MandC∈N 1 satisfyA=B+Cand Π 2C̸= 0, then there is
+C ′ ∈Γ 2Msuch thatA=B+C ′ and Π2(C) = Π 2(C ′)∈ Q2.
+Proof.GivenA=B+Cand applying Π 2 we get Π2A= Π 2B+ Π 2Cwhere Π 2A,Π 2B∈M
+and Π2C∈N. Then sinceMis pure inN, Π 2C∈M⊆ Q 2. Applying Γ 2, we get
+A=B+ Γ 2Π2C.
+LettingC ′ = Γ2Π2C, we haveC ′ ∈Γ 2MandA=B+C ′.
+14
+PAGE 15
+Claim2.IfC∈Γ 2Q2 andD∈ N 2 have Π2(C) = Π 2(D), then there isE∈ N 2 such that
+C=D+EandT T E≡0 ∗.
+Proof.We begin by arguing that there isd∈ N 1 such thatT C=T D+d. We have
+T T C=ω∗ andT T D≡ω∗. Thus there ish∈ N 0 such thath≡0 ∗ andT T C=T T D+h.
+By Proposition 2.13, there is a uniqued∈ N 1 such that Π 1(d) = 0 andT d=h. Since
+Π2(D) = Π 2(C), we have Π 1(T D+d) = Π 1(T D) + Π1(d) =TΠ 2(D) =TΠ 2(C) = Π 1(T C)
+andT(T D+d) =T T D+T d=T T D+h=T T C. By the uniqueness clause of Proposition
+2.13,T C=T D+d.
+NowT0 = Π 1(d) = 0, so by Proposition 2.17 we can liftdto a uniqueE∈ N 2 with
+Π2(E) = 0 andT E=d. ThenT(D+E) =T D+d=T Cand Π 2(D+E) = Π 2(D) +
+Π2(E) = Π 2(D) = Π2(C). The uniqueness clause of Proposition 2.17 givesC=D+E, and
+T T E=T d=h≡0 ∗.
+Claim3.IfC∈ N 1 hasT C≡0 ∗ then Π1C= 0. IfC∈ N 2 hasT T C≡0∗ then Π2C= 0.
+Proof.IfT C≡0 ∗, then
+TΠ 1C= Π 0(T C) = 0.
+By Proposition 2.10 this implies that Π 1C= 0. A similar argument works for the second
+clause.
+Claim4.IfC∈Γ 2Q2,D∈ N2, andT T D≡0∗, thenC+D=C.
+Proof.It suffices by the uniqueness clause of Proposition 2.17 to argue that Π 2(C+D) =
+Π2(C) andT C+T D=T C. The former is true asT T D≡0 ∗ implies that Π 2(D) = 0.
+The latter will follow from the uniqueness clause of Proposition 2.13 once we argue that
+Π1T C+ Π1T D= Π1T CandT T C+T T D=T T C. SinceT T D≡0∗, we have Π 1T D= 0.
+We haveT T C=ω∗ so that, regardless ofT T D, we haveT T C+T T D=T T C.
+We now apply Proposition 2.20. Leta↦→B a be the associated embedding ofN ∗1 into
+UBA. TakingB 0 =0, the trivial Boolean algebra, extends it to a monoid embedding ofN 1
+intoUBA∪ {0}. Then we get an embedding ofMintoUBAbya↦→B Γ2a. Suppose that
+a, b∈Mand thatB Γ2a ∼= BΓ2b +Dfor some algebraD. By the extra clause of Proposition
+2.20, there ist∈N 1 such that Γ 2a= Γ 2b+tandD ∼= Bt +SwhereSis superatomic. Set
+t′ = Π2(t)∈N. Applying Π 2 to Γ2a= Γ 2b+tgivesa=b+t ′. Ift ′ ̸= 0, purity givest ′ ∈M,
+so Π 2(Γ2(t′)) =t ′ = Π 2(t). By the claim comparing elements with the same projection,
+Γ2(t′) =t+sfor somes∈ N 2 withT T s≡0 ∗. Thusc+s=cfor everyc∈Γ 2Q2. If
+t′ = 0, thena=band Π 0(T T t) =T T(Π2(t)) = 0. HenceT T t≡0 ∗, soc+t=cfor every
+c∈Γ 2Q2.
+2.5 Pure submonoids
+Definition 2.22.LetM⊆Nbe m-monoids. We say thatMis a pure submonoid ofN
+(andNis a pure extension ofM) if whenevera, b∈Mandc∈Nsatisfya=b+c,c∈M
+Lemma 2.23.
+15
+PAGE 16
+(1) IfNis a pure extension ofMandPis a pure extension ofN, thenPis a pure
+extension ofM.
+(2) If(M k :k < ω)is a sequence of m-monoids such thatM k+1 is a pure extension ofM k
+for allk < ω, then ⋃︁k<ω Mk is a pure extension of allM ℓ forℓ < ω.
+Proof.(1) Suppose thatf, g∈Mandh∈Psatisfyf=g+h. SinceNis pure inP,h∈N,
+and sinceMis pure inN,h∈M.
+(2) LetM= ⋃︁ℓ<ω Mℓ. Suppose thatf, g∈M k andh∈Msatisfyf=g+h. Then
+h∈M ℓ for someℓwhich we can choose to be≥k, and sinceM k is pure inM ℓ,h∈M k.
+2.6 Special monoids
+Definition 2.24.LetMbe an m-monoid. An elemente∈Mis special inMif for all
+f∈M,e+f=eimpliesf= 0. The set of all elements that are special inMwill be
+denoted byM s. We say thatMis special if every element ofMis generated by a sum of
+special elements, i.e.,Mis generated byM s. IfMis a submonoid of the m-monoidN,N
+is a special extension ofMif every element that is special inMis special inN, that is,
+Ms ⊆N s.
+Given an m-monoid, we define a natural preorder by settingb≤aif there iscsuch that
+b+c=a. A special elementasatisfies the Schroder-Bernstein property: ifa≤bandb≤a
+thena=b.
+Lemma 2.25(Lemma 2.13.2).
+(1) IfNis a special extension ofMandPis a special extension ofN, thenPis a special
+extension ofM.
+(2) If(M k :k < ω)is a sequence of m-monoids such thatM k+1 is a special extension of
+Mk for allk < ω, then ⋃︁k<ω Mk is a special extension of allM ℓ forℓ < ω.
+Proposition 2.26(Proposition 2.13.3).Ifeis a non-zero element of the m-monoidM, then
+there is a special and pure extensionNofMsuch that:
+(1)e=e 0 +e 1, wheree 0 ande 1 are not zero and special inN;
+(2)Nis generated as a monoid byM∪ {e 0, e1};
+(3) iff ′ =f+me 0 +ne 1 withf ′, f∈Mnon-zero andm, n∈ω, thenm=nand
+f ′ =f+me;
+(4) ifΛ :M→M ′ is a morphism of m-monoids, andΛe=f 0 +f 1 inM ′, then there is
+an extensionΛ ′ ofΛto a morphism fromNtoM ′ such thatΛ ′e0 =f 0 andΛ ′e1 =f 1.
+Proof.We can see thatNis a pure extension ofMfrom property (3). Iff=g+hwith
+f, g∈M, we can writeh=h ′ +me 0 +ne 1 withh ′ ∈M. Thenf= (g+h ′) +me 0 +ne 1,
+whence by (3) we havem=nandh=h ′ +me∈M.
+16
+PAGE 17
+For a more direct argument to shed some light on what is going on, the construction of
+Nis as follows. LetP=M×N×Nbe the monoid product, with addition onN. Define
+an equivalence relation∼onPby (f, m, n)∼(f ′, m′, n′) if and only ifm−n=m ′ −n ′,
+f+me=f ′ +m ′e, andf+ne=f ′ +n ′e. LetN=P/∼be the quotient monoid. Suppose
+that (f,0,0) = (f ′,0,0) + (g, m, n) inN. We must argue that (g, m, n)∼(g′,0,0) for some
+g′. Since (f,0,0) = (f ′ +g, m, n) we havem=nandf=f ′ +g+me. Then, letting
+g′ =g+me, we have (g, m, n)∼(g ′,0,0).
+Corollary 2.27(Corollary 2.13.4).IfMis a countable m-monoid, then there is a special
+and pure extensionNofMsuch thatNis a countable, special, atomlessm-monoid.
+Proof.Repeatedly apply Proposition 2.26, using Lemmas 2.23 and 2.25 to show that the
+extension is special and pure.
+2.7 Refinements
+Proposition 2.28(Proposition 2.14.2).Ife 0,e 1,f 0, andf 1 are non-zero elements of the
+m-monoidMthat satisfye 0 +e 1 =f 0 +f 1, then there is a special and pure extensionNof
+Msuch that
+(1)Ncontains special elements{g i,j :i, j= 0,1}such thate i = ∑︁j=0,1 gi,j andf j =∑︁
+i=0,1 gi,j fori, j= 0,1;
+(2)Nis generated as a monoid byM∪ {g i,j :i, j= 0,1};
+(3) ifg ′ =g+ ∑︁i,j=0,1 ri,jgi,j withg, g′ ∈Mandr i,j ∈ωthen there arem i, nj ∈ωsuch
+thatr i,j =m i +n j fori, j= 0,1, andg ′ =g+ ∑︁i=0,1 miei + ∑︁j=0,1 njfj inM;
+(4) ifΛ :M→M ′ is a morphism of m-monoids and theh i,j are non-zero elements of
+M ′ satisfyingΛe i = ∑︁j=0,1 hi,j andΛf j = ∑︁i=0,1 hi,j fori, j= 0,1, then there is an
+extensionΛ ′ ofΛto a morphism ofNtoM ′ that satisfiesΛ ′(gi,j) =h i,j fori, j= 0,1.
+Proof.We can obtain the purity from (3). Suppose thatf=g+hwithf, g∈M. We can
+writeh=h ′ + ∑︁i,j=0,1 ri,jgi,j withh ′ ∈M. Thenf= (g+h ′) + ∑︁i,j=0,1 ri,jgi,j and by (3)
+there arem i andn j such thatr i,j =m i +n j, and so
+h=h ′ + ∑︂
+i,j=0,1
+ri,jgi,j =h ′ +m 0e0 +m 1e1 +n 0f0 +n 1f1.
+Again, we will also outline the direct argument. LetM 2(N) be the 2×2 matrices with
+entries inN. Matrix addition makes this a monoid. Let
+α0 =
+[︃1 1
+0 0
+]︃
+, α1 =
+[︃0 0
+1 1
+]︃
+, β0 =
+[︃1 0
+1 0
+]︃
+, β1 =
+[︃0 1
+0 1
+]︃
+.
+Define a semigroup homomorphismϕ:M 2(N)→Zby
+ϕ
+(︃[︃a b
+c d
+]︃)︃
+=a+d−b−c.
+Note thatϕ(α i) =ϕ(β j) = 0 fori, j= 0,1. We also make use of the following lemma.
+17
+PAGE 18
+Lemma 2.29(Lemma 2.14.1).
+(1) Everyγ∈M 2(ω)can be represented in the form
+γ=δ+
+∑︂
+i=0,1
+miαi +
+∑︂
+j=0,1
+njβj,(*)
+whereδ∈M 2(ω)is either diagonal or counter-diagonal, and them i, nj ∈ωsatisfy
+n0n1 = 0. We call such a representation reduced.
+(2) In the reduced representation(*)ofγ, the matrixδis zero if and only ifϕ(γ) = 0; in
+this case, the reduced representation is unique.
+LetPbe the monoid productM×M 2(N). Define a relation onPby setting (g, γ)∼
+(g′, γ′) if there isδ∈M 2(N) andm i, nj, m′i, n′j ∈Nsuch that
+γ=δ+
+∑︂
+i
+miαi +
+∑︂
+njβj, γ ′ =δ+ ∑︂
+i
+m′iαi + ∑︂ n′jβj (1)
+and
+g+
+∑︂
+i
+miei +
+∑︂
+j
+njfj =g ′ + ∑︂
+i
+m′iei + ∑︂
+j
+n′jfj.(2)
+Putting the equations in (1) in reduced form, we can use the fact thate 0 +e 1 =f 0 +f 1 to
+modify (2) correspondingly. The transitive closure≈of∼is an equivalence relation. Let
+N=P/≈.Membeds inNviag↦→(g,0).
+We must show thatMis pure inN. Suppose that (g,0) = (g ′,0) + (h, γ) = (g′ +h, γ).
+Then there is a sequence
+(g,0) = (g 0, γ0)∼(g 1, γ1)∼ · · · ∼(gt, γt) = (g′ +h, γ).
+Then argue thatϕ(γ) =ϕ(γ t) =· · ·=ϕ(γ0) =ϕ(0) = 0, so that the reduced forms in (1)
+are unique. Then we can write
+γt =
+∑︂
+i
+miαi +
+∑︂
+j
+njβj
+and check that
+g=g ′ +h+ ∑︂ miei + ∑︂ njfj.
+We then note that forh ′ =h+ ∑︁ miei + ∑︁ njfj, which is an element ofM, (h, γ)∼(h ′,0)
+and soh ′ = (h, γ)/≈was actually inM.
+Hence any m-monoid can be embedded in a refinement monoid (r-monoid for short),
+which is an m-monoid satisfying in addition the RP.
+18
+PAGE 19
+2.8 Models
+Definition 2.30.LetRbe the set of countable, non-empty subsetsαofP <ω−{()}satisfying
+CP and such that all elements ofαhave a common sum, that is, whenever (ai)i<n and (bj)j<m
+are elements ofα, ∑︁i<n ai = ∑︁j<m bj. We define the addition, trace, and additive identity
+onRas onP 1.
+Note thatP 1 ⊆ R.
+Definition 2.31.LetMbe a countable m-monoid. A submodel ofMis a mapping Ψ :
+M→ Rsuch that
+(1) Ψ(e) = 0 if and only ife= 0,
+(2) Ψ(e) + Ψ(f)⊆Ψ(e+f) for alle, f∈M.
+(3) for everye∈Mand every finite tuplea∈ P <ω, including the empty tuple,
+([ω∗],a)∈Ψ(e) =⇒([ω ∗],[ω ∗],a)∈Ψ(e).
+A submodel Ψ ofMis a model ofMif it is an m-monoid morphism ofMtoP 1 = ∆Psuch
+that
+(4) ife∈M s,f∈M, ande̸=f, then Ψ(e)̸= Ψ(f).
+Pierce’s definition of a submodel omits condition (3), which Ketonen includes in his
+definition ofG ′. This omission leaves a gap in the proof of the Basic Lemma (Pierce’s
+Proposition 2.19.1, Lemma 2.34 here). Adding condition (3) requires minor changes to the
+proofs of Pierce’s Proposition 2.18.1(b) and Lemma 2.19.2, both of which are used in that
+argument.
+Let ˆwconsist of all finite tuples of [ω ∗] and 0 with at least one [ω ∗] appearing. This is
+modified from Pierce, where ˆwwas defined as the set of finite tuples (0, . . . ,0,[ω∗],0, . . . ,0)
+with only a single [ω∗] appearing. This modification is made so that ˆwis an admissible value
+for a submodel to take.
+For a subsetαofP <ω − {()}, the domain ofαis
+domα={a∈ P:aoccurs in somea∈α}.
+IfMis a collection of subsets ofP <ω − {()}, usually whenMis a submonoid ofR, let
+domM= ⋃︁α∈M domα.
+Definition 2.32.LetMandNbe m-monoids withMa submonoid ofN. Let Ψ be a
+submodel ofMand let Θ be a submodel ofN. Θ is an expansion of Ψ if for alle∈M,
+Θ(e)∩
+(︁
+(dom Ψ(M))<ω − {()})︁ = Ψ(e).
+Proposition 2.33(Proposition 2.16.3).LetM 0 ⊆M 1 ⊆ · · ·be an increasing sequence of
+m-monoids with unionM. For eachk < ω, letΨ k be a submodel ofM k, and suppose that
+Ψk+1 is an expansion ofΨ k. Fore∈M k, put
+Θk(e) =
+⋃︂
+n≥k
+Ψn(e).
+Then the following hold for everyk < ω.
+19
+PAGE 20
+(1)Θ k is a submodel ofM k expandingΨ k.
+(2) Ifk≤n, thenΘ n ↾M k = Θk.
+(3) IfΨ n is a model for everyn≥k, thenΘ k is a model ofM k.
+Thus there is a well-defined mapΘ ω :M→ Rgiven byΘ ω(e) = Θk(e)whenevere∈M k. It
+is a submodel ofMexpanding everyΨ k. If everyΨ k is a model, thenΘ ω is a model ofM.
+We callΘ ω the limit of the sequence.
+The following lemma is what Ketonen calls the Basic Lemma.
+Lemma 2.34(Proposition 2.19.1).IfMis a countable, special m-monoid, andΨis a
+submodel ofM, then there is an expansion ofΨto a model ofM.
+2.9 Chains of models and special extensions
+Proposition 2.35(Proposition 2.17.1).LetM 0 ⊆M 1 ⊆ · · ·be a chain of countable sub-
+monoids of the m-monoidMand suppose that fork < ω,Ψ k is a model ofM k withΨ k+1 an
+expansion ofΨ k. Assume that:
+(i) eachM k is special, andM k+1 is a special and pure extension ofM k;
+(ii) ife 0 +e 1 =f 0 +f 1 inM k, then there areg i,j ∈M k+1 such thate i = ∑︁j=0,1 gi,j and
+fj = ∑︁i=0,1 gi,j fori, j= 0,1;
+(iii) ife∈M k and(a 0, a1)∈Ψ k(e), thene=e 0 +e 1 inM k+1 whereTΨ k+1(ei) =a i for
+i= 0,1.
+IfΨ 0M ∗0 ⊆ Q1, thena↦→B a embedsM ∗0 intoUBA. Extend the family toM 0 by takingB 0
+to be the trivial Boolean algebra. Fora, b∈M 0 the following hold.
+(1)B 0 ∼= 0andB a ⊕B b ∼= Ba+b.
+(2) ifB a ∼= Bb, thena=b
+Moreover, ifPis pure inM 0,
+(1) for a, b∈P, if Bb ∼= Ba ⊕D for some algebra D, then there is t∈P with a+t=b
+and D⊕B s ∼= Bt+s for every s̸= 0.
+Proof.We may assume thatM= ⋃︁k<ω Mk. Let Θ be the limit of the sequence Ψ k which is
+a model ofMand an expansion of each Ψ k by Proposition 2.33 (2.16.3). For eache∈M,
+define
+Λ(e) ={(Θf i)i<n : (fi)i<n ∈M <ω − {()},∑︂
+i<n
+fi =e}.
+LetN={Λ(e) :e∈M}. Pierce shows that Λ embedsMas a submonoid ofP 2 and that
+Λ(M ∗0 )⊆ Q2. Indeed, fore∈M ∗0 ,T TΛ(e) =TΘ(e) =TΨ 0(e) = [ω ∗]. Proposition 2.21
+therefore gives the asserted embedding ofM ∗0 .
+20
+PAGE 21
+For the moreover clause, suppose thatPis pure inM 0, and argue as follows. LetQ=
+Λ(P). ThenQ ∗ = Λ(P ∗)⊆Λ(M ∗0 )⊆ Q2. We will argue thatQis a pure submonoid of
+N. Suppose that Λ(e) = Λ(f) + Λ(g) wheree, f∈Pandg∈M. Writef= ∑︁i<n fi and
+g= ∑︁ gi as a sum of special elements. Then (Θf 0, . . . ,Θfn−1,Θg 0, . . . ,Θgm−1)∈Λ(e), say
+as witnessed bye= ∑︁i<n f ′i + ∑︁i<m g′i with Θf ′i = Θfi fori < nand Θg ′i = Θgi fori < m.
+Since thef i andg i are special,f i =f ′i andg i =g ′i. But thene=f+g, and sincePis pure
+inM 0,g∈P. Thus Λ(g)∈Q.
+Fora, b∈P ∗, apply the moreover clause of Proposition 2.21 toQ ∗, whose union with
+{0}isQ. The remainder inNbelongs toQby purity, so it is Λ(t) for somet∈P. Pulling
+back along Λ givesa+t=bandD⊕B s ∼= Bt+s for everys∈M ∗0 . Ifa= 0, thenD ∼= Bb
+and we may taket=b. Ifb= 0, the decomposition forcesa= 0 as well.
+Proposition 2.36(Proposition 2.18.1).LetMbe a countable m-monoid, and suppose that
+Θis a submodel ofM.
+(1) Supposee∈M ∗ and(a,b)∈Θ(e), whereb= (b 1, . . . , bn−1)is a nonempty tuple. If
+a̸= 0andTb= ∑︁n−1j=1 bj ̸= 0, then there is a special and pure extensionNofMand
+an expansionΘ ′ ofΘto a submodel ofNwith the properties:
+(a)Nis generated byM∪ {e 0, e1}wheree 0, e1 are non-zero special inNande=
+e0 +e 1;
+(b)(a)∈Θ ′(e0)andb∈Θ ′(e1);
+(c)Θ ′ ↾M= Θ.
+(2) Ife 0 +e 1 =f 0 +f 1 inM ∗, then there is a special and pure extensionNofMthat is
+generated byM∪ {g i,j :i, j= 0,1}with theg i,j non-zero special elements ofNand
+ei = ∑︁j=0,1 gi,j andf j = ∑︁i=0,1 gi,j fori, j= 0,1, and there is an expansionΘ ′ ofΘ
+to a submodel ofN.
+Proof.The monoidNfor (1) is chosen using Proposition 2.26 (2.13.3) and for (2) using
+Proposition 2.28 (2.14.2). Thus, we can chooseNin both cases to be a pure extension. The
+rest of the argument is the extension of Θ to Θ ′, which is the same.
+2.10 Putting it all together
+We now prove Theorem 2.1. LetPbe a countable commutative semigroup which we will
+embed inBA. Starting with a countable m-monoidM 0 containingPas a subsemigroup of
+M ∗0 , we will construct a chain of countable m-monoidsM k and models Ψ k ofM k satisfying
+Proposition 2.35. The construction of theM k is inductive, with the inductive step being
+given by the following lemma which follows from Proposition 2.36 and the Basic Lemma,
+Lemma 2.34.
+Lemma 2.37(Lemma 2.20.1).LetMbe a countable specialm-monoid, and letΨbe a model
+ofM.
+21
+PAGE 22
+(a) Ife∈Mand(a 0, a1)∈Ψ(e), then there exist a special and pure extension ofMto a
+countable specialm-monoidN, an expansionΘofΨto a model ofN, and elements
+e0, e1 ∈Nsuch that
+e=e 0 +e 1 andTΘ(e i) =a i (i= 0,1).
+Ifa i = 0for somei, takeN=M,Θ = Ψ,e i = 0, ande 1−i =e, sinceTΨ(e) =
+a0 +a 1 =a 1−i.
+(b) Ife 0 +e 1 =f 0 +f 1 inM, then there exist a special and pure extension ofMto a
+countable specialm-monoidN, an expansionΘofΨto a model ofN, and elements
+gi,j ∈Nfori, j= 0,1such that
+ei =g i,0 +g i,1 (i= 0,1), f j =g 0,j +g 1,j (j= 0,1).
+We begin the construction by adding a new zero element toPobtaining an m-monoid
+P∪ {0}. Note thatPis pure inP∪ {0}. This can be embedded as a pure submonoid into
+a countable special m-monoidN. We define a submodel Ψ ofNby setting Ψ(0) = 0 and
+Ψ(e) = ˆwfor alle∈N ∗. Lemma 2.34 expands Ψ to a model Ψ 0 ofN. Since [ω ∗] =TΨ(e) =
+TΨ 0(e) for alle∈N ∗, we have Ψ 0P⊆Ψ 0N ∗ ⊆ Q1. SetM 0 =Nfor our first step of the
+inductive construction.
+Now suppose that for somem≥0 we have constructed countable special m-monoids
+M0, . . . , Mm with models Ψ 0, . . . ,Ψm, such thatM k+1 is a special and pure extension of
+Mk, Ψ k+1 is an expansion of Ψ k, and the condition (ii) and (iii) of Proposition 2.35 are
+fulfilled. We must constructM m+1 and Ψ m+1. Let{(e k, ak0, ak1) :k < ω}enumerate the
+triples (e, a0, a1) such thate∈M m and (a0, a1)∈Ψ m(e), and let{(e k0, ek1, fk0, fk1) :k < ω}
+enumerate the quadruples (e 0, e1, f0, f1) such thate 0 +e 1 =f 0 +f 1. We will construct
+Mm+1 by constructing a sequenceM m =N 0, N1, N2, . . .of countable special m-monoids and
+a sequence Ψ m = Θ0,Θ 1, . . .of models such thatNℓ+1 is a special and pure extension ofN ℓ,
+Θℓ+1 is an expansion of Θ ℓ to a model ofN ℓ+1, and
+(1) ifℓ= 2k, thene k =f 0 +f 1 inN ℓ+1 whereTΘ ℓ+1(fi) =a ki fori= 0,1, and
+(2) ifℓ= 2k+ 1 thene ki = ∑︁j=0,1 gi,j andf kj = ∑︁i=0,1 gi,j inN ℓ+1.
+These are produced by Lemma 2.37. Then letM m+1 = ⋃︁ Nℓ and Ψ m+1 be the limit of the
+sequence of expansions Θ ℓ. By Lemmas 2.25 and 2.23,M m+1 is a special and pure extension
+ofM m, and by Proposition 2.33 Ψ m+1 is an expansion of Ψ m to a model ofM m+1. We also
+ensured that conditions (ii) and (iii) of Proposition 2.35 are satisfied fork=m.
+This finishes the inductive construction. Applying Proposition 2.35, we get thatN∗ =M ∗0
+embeds inUBA. AdjoiningB 0 =0extends the family toM 0, with the following properties.
+(1)B 0 is trivial andB a ⊕B b ∼= Ba+b.
+(2) ifB a ∼= Bb, thena=b.
+(3) for a, b∈M ∗0 , if Bb ∼= Ba ⊕D for some algebra D, then there is t∈M 0 with a+t=b
+and D⊕B s ∼= Bt+s for every s∈M ∗0 .
+22
+PAGE 23
+SinceP∪ {0}is a pure submonoid ofM 0, we may restrict the extended family toP∪ {0}.
+(1)B 0 is trivial andB a ⊕B b ∼= Ba+b.
+(2) ifB a ∼= Bb, thena=b.
+(3) if a, b∈P and Bb ∼= Ba ⊕D for some algebra D, then there is t∈P∪ {0} with a+t=b
+and D⊕B s ∼= Bt+s for every s∈P.
+3 The monoid of finite embeddings
+Forn∈ω, let [n] ={0, . . . , n−1}. Consider the triples (G, H, f) whereGis a graph on [m],
+His a graph on [n], andf: [m]→[n] is an embedding ofGintoH(as induced subgraphs).
+We say that the type of (G, H, f) is the half-open interval [m, n). For eachn, also introduce
+an error symbolE n.
+LetMbe the countable monoid generated by the triples (G, H, f) together with the
+errorsE n, according to the following relations:
+•If (G, H, f) has type{ℓ↦→m}and (G ′, H′, f′) has type{m↦→n}andH ∼= G′, then
+(G, H, f) + (G′, H′, f′) = (G, H′, f′ ◦g).
+•If (G, H, f) has type{m↦→n}and (G ′, H′, f′) has type{p↦→q}and [m, n)∩[p, q)̸=∅,
+then (G, H, f) + (G′, H′, f′) =E (n−m)+(p−q).
+•If (G, H, f) has type{ℓ↦→m}and (G ′, H′, f′) has type{m↦→n}andH≇G ′, then
+(G, H, f) + (G′, H′, f′) =E n−ℓ.
+•E r +E s =E r+s.
+Each non-zero element ofMis either one of the error termsE n or can be represented either
+in the form
+(G1, H1, f1) +· · ·+ (Gn, Hn, fn)
+where (Gi, Hi, fi) has type [a i, bi) and the intervalsb 1 < a2 < b2 <· · ·< an.
+Indeed, define the sum of
+(G1, H1, f1) +· · ·+ (Gn, Hn, fn) and (G ∗1, H∗1 , f∗1 ) +· · ·+ (G∗m, H∗m, f∗m)
+by...
+4 The Borel reduction
+Apply Theorem??to the semigroupMto get for eacha∈Ma countable Boolean algebra
+Ba such that
+(1)B 0 is trivial andB a ⊕B b ∼= Ba+b.
+(2) IfB a ∼= Bb, thena=b.
+23
+PAGE 24
+(3) IfB b ∼= Ba ⊕Dfor some algebraD, then there is at∈Mand a Boolean algebraD
+such thata+t=b,B t ∼= D⊕E, andB s ⊕E ∼= Bs for alls∈M. In particular,
+D⊕B s ∼= Bs+t for everys∈M.
+Since there are countably many such Boolean algebras, we may use them in defining a Borel
+map.
+Definition 4.1.LetGbe a graph on domainN. For eachn, letG n beGrestricted to [n],
+and letf n :G n →G n+1 be the embedding by containment. Define
+B(G) =
+∗∑︂
+n∈ω
+B[fn]
+where this denotes the 1-point sum. The mapG↦→ B(G) is a Borel map.
+The next two lemmas show that this is a Borel reduction of graphs to Boolean algebras.
+Lemma 4.2.IfG ∼= H, thenB(G) ∼= B(H).
+Proof.Letπ:G→Hbe an isomorphism. Define a sequence of numbers 0≤m 0 ≤n 0 ≤
+m1 ≤n 1 ≤ · · ·such thatπ([0, mk])⊆[0, n k] andπ −1([0, nk])⊆[0, m k+1].
+picture
+Define embeddingsα k :G mk →H nk given byπandβ k :H nk →G mk+1 given byπ −1. Note
+thatβ k ◦α k is the inclusion mapf mk+1−1 ◦ · · · ◦fmk :G mk →G mk+1 andα k+1 ◦β k is the
+inclusion maph nk+1−1 ◦ · · · ◦hnk :H nk →H nk+1.
+Thus
+B(G) ∼= B[fm0−1◦···◦f0] +B [α0] +B [β0] +B [α1] +B [β1] +· · ·
+and
+B(H) ∼= B[hn0−1◦···◦h0] +B [β0] +B [α1] +B [β1] +· · ·
+Butα 0 ◦f m0−1 ◦ · · · ◦f0 is the embedding of the empty graph intoH n0, which is the same as
+hn0−1 ◦ · · · ◦h0.
+Lemma 4.3.IfB(G) ∼= B(H)thenG ∼= H.
+Proof.Suppose thatB(G) ∼= B(H) via an isomorphismγ:B(G)→ B(H). We define an
+isomorphismπ:G→Husing a back-and-forth argument. In doing so, we construct a finite
+sequence of numbers 0≤m 0 ≤n 0 ≤m 1 ≤n 1 ≤ · · ·.
+Begin by pickingm 0 arbitrarily. Consider the initial summand
+B[f0] +· · ·+Bfm0 −1 ∼= B[fm0−1◦···◦f0].
+It maps, viaγ, to some algebraC 0 inB(H). There is somen 0 andD 0 such that
+C0 ⊕D 0 ∼= B[hn0−1◦···◦h0] ∼= B[h0] +· · ·+B[hn0−1].
+24
+PAGE 25
+Thus there ist∈Msuch thatD 0 ≡B t and
+[fm0−1 ◦ · · · ◦f0] +t= [h n0−1 ◦ · · · ◦h0].
+This can only be the case ift= [g] for some embeddingα 0 :G m0 →H n0.
+Nowγ −1 maps the initial summand
+B[hn0−1◦···◦h0] ∼= B[h0] +· · ·+B[hn0−1]
+to some algebraC ′0 inB(G). There is somem 1 andD ′0 such that
+C ′0 ⊕D ′0 ∼= B[f1] +· · ·+Bfm1 −1 ∼= B[fm1−1◦···◦f1].
+We have
+C ′0 ⊇B [f0] +· · ·+Bfm0 −1 ∼= B[fm0−1◦···◦f0].
+There ist∈Msuch thatD ′0 ≡B t and
+[hn0−1 ◦ · · · ◦h0] +t= [f m1−1 ◦ · · · ◦f1].
+Thent= [g] for some embeddingβ 0 :H n0 →G m1. Continue in this way.
+Lemma 4.4.The closure under isomorphism of the image ofBis Borel.
+Proof.Given a Boolean algebraB, define
+IB ={p∈B:p≤q ∼= Bf wherefis a prefix embedding into some finite graphG}.
+Then the saturation of the range ofBis the classCconsisting of algebrasBsuch that
+(1)I B is a proper maximal ideal, and
+(2) for eachq∈I B withq ∼= Bg wheregis the prefix embedding into some finite graphG,
+and eacha∈I B, there isp∈I B withp≥q∨asuch thatp ∼= Bh whereh⪰gis the
+prefix mebedding into some finite graphH≻G.
+Claim1.Cis Borel and closed under isomorphism.
+Proof.
+Claim2.IfB∈ C, thenB ∼= B(G) for some graphG.
+Proof.
+Claim3.IfB ∼= B(G) for some graphG, thenB∈ C.
+Proof.
+25
+PAGE 26
+Declaration of AI Use
+This argument is a result of work by the authors over a period of about a year. The
+starting point was two unpublished notes [MS17, GM23] by Montalb´ an and Simon and the
+strategy outline by the authors in [GHT25] for approaching Vaught’s conjecture for Boolean
+algebras via Scott spectral gaps and faithful Borel reducibility. We were able to sketch of an
+argument that Scott spectral gaps for Boolean algebras are unbounded; if Boolean algebras
+had bounded Scott spectral gaps, then they could not be faithfully Borel complete, so this
+opened the door to faithful Borel completeness. This sketch was based on the construction
+from [MS17] together with the idea (Theorem 1.18) of proving a stronger version of Ketonen’s
+theorem restricting how one algebra can appear as a subalgebra of another. Up to this
+point, ChatGPT was used to interactively understand the literature; when asked about this
+problem, it failed to meaningfully help. For the faithful Borel completeness, a number of
+ideas were generated by humans as well as in conversation with ChatGPT about Vaught’s
+conjecture for Boolean algebras. ChatGPT generated, with these ideas, the final monoid of
+Section??, though given our understanding of the problem that we had developed at the
+time we think it would not have taken too much longer of serious work to come up with it.
+Other than this idea, the argument was written by humans.
+References
+[AFK26] Nathanael L. Ackerman, Cameron E. Freer, and Robin W. Knight. A coun-
+terexample to Vaught’s conjecture forL ω1,ω. Preprint,https://arxiv.org/abs/
+2610.15217, 2026.
+[Bue08] Steven Buechler. Vaught’s conjecture for superstable theories of finite rank.An-
+nals of Pure and Applied Logic, 155(3):135–172, 2008.
+[CG01] Riccardo Camerlo and Su Gao. The completeness of the isomorphism relation for
+countable Boolean algebras.Transactions of the American Mathematical Society,
+353(2):491–518, 2001.
+[FS89] Harvey Friedman and Lee Stanley. A Borel reducibility theory for classes of
+countable structures.The Journal of Symbolic Logic, 54(3):894–914, 1989.
+[Gao01] Su Gao. Some dichotomy theorems for isomorphism relations of countable models.
+The Journal of Symbolic Logic, 66(2):902–922, 2001.
+[GHT25] David Gonzalez and Matthew Harrison-Trainor. Scott spectral gaps are bounded
+for linear orderings. Preprint,https://arxiv.org/abs/2411.12084v2, 2025.
+[GK26] David Gonzalez and Julia Knight. Computable Scott sentences and the Friedman–
+Stanley embedding.The Journal of Symbolic Logic, pages 1–27, 2026. First View.
+[GM23] David Gonzalez and Antonio Montalb´ an. Theω-Vaught’s conjecture.Transac-
+tions of the American Mathematical Society, 376(8):5989–6008, 2023.
+26
+PAGE 27
+[HT18] Matthew Harrison-Trainor. Scott ranks of models of a theory.Advances in Math-
+ematics, 330:109–147, 2018.
+[HTK26] Matthew Harrison-Trainor and J. Thomas Kim. Scott spectral gaps for trees are
+bounded. Preprint,https://arxiv.org/abs/2602.07166v4, 2026.
+[HTM22] Matthew Harrison-Trainor and Antonio Montalb´ an. The tree of tuples of a struc-
+ture.The Journal of Symbolic Logic, 87(1):21–46, 2022.
+[Ive91] Paul Iverson. The number of countable isomorphism types of complete extensions
+of the theory of Boolean algebras.Colloquium Mathematicum, 62(2):181–187,
+1991.
+[Ket78] Jussi Ketonen. The structure of countable Boolean algebras.Annals of Mathe-
+matics, 108(1):41–89, 1978.
+[LU26] Michael C. Laskowski and Danielle S. Ulrich. Borel complexity of modules.Annals
+of Pure and Applied Logic, 177(9):103780, 2026.
+[Mor70] Michael Morley. The number of countable models.The Journal of Symbolic Logic,
+35(1):14–18, 1970.
+[MPSS18] Russell Miller, Bjorn Poonen, Hans Schoutens, and Alexandra Shlapentokh.
+A computable functor from graphs to fields.The Journal of Symbolic Logic,
+83(1):326–348, 2018.
+[MS17] Antonio Montalb´ an and Pierre Simon. Countable Boolean algebras. Unpublished
+notes. Results reported in [GM23], 2017.
+[PS24] Gianluca Paolini and Saharon Shelah. Torsion-free abelian groups are Borel com-
+plete.Annals of Mathematics, 199(3):1177–1224, 2024.
+[PS25] Gianluca Paolini and Saharon Shelah. Torsion-free abelian groups are faithfully
+Borel complete and pure embeddability is a complete analytic quasi-order.Science
+China Mathematics, 68(12):2809–2814, 2025.
+[Rub74] Matatyahu Rubin. Theories of linear order.Israel Journal of Mathematics,
+17(4):392–443, 1974.
+[SHM84] Saharon Shelah, Leo Harrington, and Michael Makkai. A proof of Vaught’s con-
+jecture forω-stable theories.Israel Journal of Mathematics, 49(1–3):259–280,
+1984.
+[Sil80] Jack H. Silver. Counting the number of equivalence classes of Borel and coanalytic
+equivalence relations.Annals of Mathematical Logic, 18(1):1–28, 1980.
+[Ste78] John R. Steel. On Vaught’s conjecture. In Alexander S. Kechris and Yiannis N.
+Moschovakis, editors,Cabal Seminar 76–77, volume 689 ofLecture Notes in Math-
+ematics, pages 193–208. Springer-Verlag, 1978.
+27
+PAGE 28
+[Tar56] Alfred Tarski.Ordinal Algebras. North-Holland, Amsterdam, 1956. With appen-
+dices by Chen-Chung Chang and Bjarni J´ onsson.
+28

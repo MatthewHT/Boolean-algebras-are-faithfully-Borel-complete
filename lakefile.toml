@@ -1,0 +1,12 @@
+name = "faithful_borel_comparison"
+version = "0.1.0"
+defaultTargets = ["ComparatorChallenge"]
+
+[[lean_lib]]
+name = "BooleanAlgebrasFaithfullyBorelComplete"
+
+[[lean_lib]]
+name = "FaithfulBorel436"
+
+[[lean_lib]]
+name = "ComparatorChallenge"

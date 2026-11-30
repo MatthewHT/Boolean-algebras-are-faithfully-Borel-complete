@@ -1,0 +1,600 @@
+FaithfulBorel.lean:648:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:1138:6: error: Type mismatch: After simplification, term
+  (L i (graphPrefix G i)).upper (mem i)
+ has type
+  F.le i (graphPrefix G i) (canonicalCatalog.val (enum (Valid canonicalCatalog F graphPrefix) ⋯ G p) i) 1
+but is expected to have type
+  F.le i (graphPrefix G i) (v p i) 1
+FaithfulBorel.lean:1155:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:1155:6: error: Type mismatch: After simplification, term
+  (L i (graphPrefix G i)).lower (mem i)
+ has type
+  F.le i (graphPrefix G i) 0 (canonicalCatalog.val (enum (Valid canonicalCatalog F graphPrefix) ⋯ G p) i)
+but is expected to have type
+  F.le i (graphPrefix G i) 0 (v p i)
+FaithfulBorel.lean:1246:12: error: unsolved goals
+case mk
+A B C D : Order
+u : Iso A C
+v : Iso B D
+fst✝ : A.carrier
+snd✝ : B.carrier
+⊢ (fst✝, snd✝) = (fst✝, snd✝)
+FaithfulBorel.lean:1247:13: error: unsolved goals
+case mk
+A B C D : Order
+u : Iso A C
+v : Iso B D
+fst✝ : C.carrier
+snd✝ : D.carrier
+⊢ (fst✝, snd✝) = (fst✝, snd✝)
+FaithfulBorel.lean:1660:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:1761:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:1762:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:1790:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:1790:4: error: Type mismatch: After simplification, term
+  hmap i
+ has type
+  @Eq Nat ((s (Arrow.ofEmb (u.thenEmb v) ⋯).lo).color ↑i)
+    ((s (Arrow.ofEmb (u.thenEmb v) ⋯).hi).color ↑((Arrow.ofEmb (u.thenEmb v) ⋯).map.map i))
+but is expected to have type
+  @Eq Nat ((s a).color ↑i) ((s c).color ↑(v.map ⟨↑(u.map i), ⋯⟩))
+FaithfulBorel.lean:1791:2: error: unsolved goals
+case refine_4
+a b c : Nat
+F : Graph a
+U : Graph b
+H : Graph c
+P : Probe
+ctx : Word
+u : Emb F U
+v : Emb U H
+hu : a < b
+hv : b < c
+s : Nat → Mark
+hc : ∀ (t : Nat), countAt t ctx + bit a c t ≤ 1
+ho : P.observe (s P.lo) (s P.hi)
+hctx : accept P s ctx
+hf :
+  (s (Arrow.ofEmb (u.thenEmb v) ⋯).lo).object = ⟨(Arrow.ofEmb (u.thenEmb v) ⋯).lo, (Arrow.ofEmb (u.thenEmb v) ⋯).source⟩
+hh :
+  (s (Arrow.ofEmb (u.thenEmb v) ⋯).hi).object = ⟨(Arrow.ofEmb (u.thenEmb v) ⋯).hi, (Arrow.ofEmb (u.thenEmb v) ⋯).target⟩
+hmap :
+  ∀ (i : Fin (Arrow.ofEmb (u.thenEmb v) ⋯).lo),
+    (s (Arrow.ofEmb (u.thenEmb v) ⋯).lo).color ↑i =
+      (s (Arrow.ofEmb (u.thenEmb v) ⋯).hi).color ↑((Arrow.ofEmb (u.thenEmb v) ⋯).map.map i)
+hl : P.lo ≤ a
+hr : c ≤ P.hi
+mark : Mark := { object := ⟨b, U⟩, color := fun j => if hj : j < b then (s c).color ↑(v.map ⟨j, hj⟩) else 0 }
+s' : Nat → Mark := fun n => if n = b then mark else s n
+off : ∀ {i : Nat}, i ≠ b → s' i = s i
+onB : s' b = mark
+i : Fin (Arrow.ofEmb v hv).lo
+hi : ↑i < b
+⊢ (s c).color ↑(v.map ⟨↑i, ⋯⟩) = (s c).color ↑(v.map i)
+FaithfulBorel.lean:1804:37: warning: This simp argument is unused:
+  Nat.add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contextTest, countAt, accept_pair, Nat.add_comm, Nat.add_left_comm, Nat.add_assoc, and_comm,
+    and_left_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:1805:50: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contextTest, countAt, Nat.add_zero, accept_pair, Nat.add_comm, Nat.add_left_comm, Nat.add_assoc,
+    and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:1855:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:1856:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:1925:27: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.99 ∈ ?m.99 :: ?m.100
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:1919:28: error: unsolved goals
+a b c : Nat
+F : Graph a
+U : Graph b
+H : Graph c
+u : Emb F U
+v : Emb F H
+hu : a < b
+hv : b < c
+w : Word
+eq : label (Arrow.ofEmb v ⋯) = label (Arrow.ofEmb u hu) + ofWord w
+f : Arrow := Arrow.ofEmb v ⋯
+g : Arrow := Arrow.ofEmb u hu
+rel : Related [Generator.arrow f] (Generator.arrow g :: w)
+ok : test (probe f) [Generator.arrow f]
+left✝ : ∀ (t : Nat), countAt t (Generator.arrow g :: w) ≤ 1
+s : Nat → Mark
+obs : (probe f).observe (s (probe f).lo) (s (probe f).hi)
+accepts : accept (probe f) s (Generator.arrow g :: w)
+⊢ ∃ world, world b = ⟨b, U⟩ ∧ world c = ⟨c, H⟩ ∧ Tiling world b c w
+FaithfulBorel.lean:1954:28: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.59 ∈ ?m.59 :: ?m.60
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:1963:26: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.58 ∈ ?m.58 :: ?m.59
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:2106:27: warning: This simp argument is unused:
+  remn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hword]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:2172:51: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2172:62: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2170:4: error: unsolved goals
+case compose.inl
+cut : Nat
+P : Probe
+s : Nat → Mark
+a b c : Nat
+F : Graph a
+U : Graph b
+H : Graph c
+u : Emb F U
+v : Emb U H
+hu : a < b
+hv : b < c
+vr : accept P s [Generator.arrow (Arrow.ofEmb (u.thenEmb v) ⋯)]
+cnt : bit a b cut + bit b c cut = bit a c cut
+gap : bit a b cut + (bit b c cut + 0) = 0
+key : label (Arrow.ofEmb u hu) + label (Arrow.ofEmb v hv) = label (Arrow.ofEmb (u.thenEmb v) ⋯)
+before : cut < a
+hb : ¬b ≤ cut
+hc : ¬c ≤ cut
+⊢ (if b ≤ cut then label { lo := a, hi := b, source := F, target := U, map := u, strict := hu } else 0) +
+      ((if c ≤ cut then label { lo := b, hi := c, source := U, target := H, map := v, strict := hv } else 0) + 0) =
+    (if c ≤ cut then label { lo := a, hi := c, source := F, target := H, map := u.thenEmb v, strict := ⋯ } else 0) + 0
+FaithfulBorel.lean:2174:52: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2174:63: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2174:6: error: Type mismatch: After simplification, term
+  key
+ has type
+  label { lo := a, hi := b, source := F, target := U, map := u, strict := hu } +
+      label { lo := b, hi := c, source := U, target := H, map := v, strict := hv } =
+    label { lo := a, hi := c, source := F, target := H, map := u.thenEmb v, strict := ⋯ }
+but is expected to have type
+  ((if b ≤ cut then label { lo := a, hi := b, source := F, target := U, map := u, strict := hu } else 0) +
+      if c ≤ cut then label { lo := b, hi := c, source := U, target := H, map := v, strict := hv } else 0) =
+    if c ≤ cut then label { lo := a, hi := c, source := F, target := H, map := u.thenEmb v, strict := ⋯ } else 0
+FaithfulBorel.lean:2175:50: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.268 ∈ ?m.268 :: ?m.269
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:2176:47: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.307 ∈ ?m.307 :: ?m.308
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:2177:48: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.346 ∈ ?m.346 :: ?m.347
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:2178:50: error: Function expected at
+  List.mem_cons_self
+but this term has type
+  ?m.385 ∈ ?m.385 :: ?m.386
+
+Note: Expected a function because this term is being applied to the argument
+  _
+FaithfulBorel.lean:2172:51: warning: This simp argument is unused:
+  if_neg hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [leftValue, leftAtom, Arrow.ofEmb, if_neg hc, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:2172:62: warning: This simp argument is unused:
+  if_neg hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [leftValue, leftAtom, Arrow.ofEmb, if_neg hb, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:2172:73: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [leftValue, leftAtom, Arrow.ofEmb, if_neg hb, if_neg hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FaithfulBorel.lean:2243:35: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2243:46: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2243:57: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2280:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2283:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2479:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2484:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2487:64: error: `dsimp` made no progress
+FaithfulBorel.lean:2495:16: warning: declaration uses `sorry`
+FaithfulBorel.lean:2731:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2739:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2746:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2749:23: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2761:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2762:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2762:47: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:2772:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:2775:22: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3130:27: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3132:27: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3134:39: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3134:51: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3137:26: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3137:38: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3140:26: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3140:38: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3162:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3162:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3164:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3164:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3165:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3165:42: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3242:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  (graphSum F L H).le (intervalTop F H 0 (n k)) (e.f (intervalTop F G 0 (Classical.choose ⋯)))
+but is expected to have type
+  (graphSum F L H).le (intervalTop F H 0 (n k)) (e.f (intervalTop F G 0 (m (k + 1))))
+FaithfulBorel.lean:3554:26: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3706:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:3836:37: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3836:47: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3982:61: error: `dsimp` made no progress
+FaithfulBorel.lean:4003:13: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4003:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:3996:16: warning: declaration uses `sorry`
+FaithfulBorel.lean:4016:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4014:9: error: unsolved goals
+case zero
+M : Type
+inst✝ : Add M
+T : Labels M
+C : Chain
+eq : rise C 0 = inclusion C.limit ⋯
+⊢ T.tag (Arrow.ofEmb (inclusion C.limit ⋯) ⋯) = T.tag (Arrow.ofEmb (inclusion C.limit ⋯) ⋯)
+FaithfulBorel.lean:4024:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:4024:60: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4019:11: error: unsolved goals
+case succ
+M : Type
+inst✝ : Add M
+T : Labels M
+C : Chain
+k : Nat
+len : shiftCuts.predLength (k + 1) = 1
+⊢ T.tag (Arrow.ofEmb (inclusion C.limit ⋯) ⋯) = T.tag (Arrow.ofEmb (inclusion C.limit ⋯) ⋯)
+FaithfulBorel.lean:4233:52: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+FaithfulBorel.lean:4239:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:4239:36: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4257:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4264:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+FaithfulBorel.lean:4462:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  label (Arrow.ofEmb ?u ?hu) + label (Arrow.ofEmb ?v ?hv)
+in the target expression
+  label (Arrow.ofEmb initial.prefixArrow.map hp) + label (Arrow.ofEmb v hv) = label (Arrow.ofEmb last.prefixArrow.map ⋯)
+
+case refl
+a : Nat
+P : StrictPresentation.Graph a
+hp : 0 < a
+c : Nat
+V : StrictPresentation.Graph c
+hv : a < c
+v : Emb P V
+initial : Stage := { size := a, graph := P, pos := hp }
+last : Stage := { size := c, graph := V, pos := ⋯ }
+⊢ label (Arrow.ofEmb initial.prefixArrow.map hp) + label (Arrow.ofEmb v hv) = label (Arrow.ofEmb last.prefixArrow.map ⋯)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    hp
+  has type
+    0 < a
+  but is expected to have type
+    initial.prefixArrow.lo < initial.prefixArrow.hi
+  in the application
+    Arrow.ofEmb initial.prefixArrow.map hp
+FaithfulBorel.lean:4579:4: error: Type mismatch: After simplification, term
+  bounded_maximal F L G
+ has type
+  And (∃ a, bounded F L G a)
+    ((∀ (a b : Nat), bounded F L G b → (graphSum F L G).le a b → bounded F L G a) ∧
+      (∀ (a b : Nat),
+          bounded F L G a →
+            bounded F L G b → ∃ p, bounded F L G p ∧ (graphSum F L G).le a p ∧ (graphSum F L G).le b p) ∧
+        (∃ a, ¬bounded F L G a) ∧
+          ∀ (a : Nat),
+            ¬bounded F L G a →
+              ∃ p, bounded F L G p ∧ RangeClass.joinIsTop (fun a b x => (graphSum F L G).le a b) a p ())
+but is expected to have type
+  And (∃ a, bounded F L G a)
+    ((∀ (a b : Nat), bounded F L G b → (graphSum F L G).le a b → bounded F L G a) ∧
+      (∀ (a b : Nat),
+          bounded F L G a →
+            bounded F L G b → ∃ p, bounded F L G p ∧ (graphSum F L G).le a p ∧ (graphSum F L G).le b p) ∧
+        (∃ a, ¬bounded F L G a) ∧
+          ∀ (a : Nat),
+            ¬bounded F L G a → ∃ p, bounded F L G p ∧ RangeClass.joinIsTop (fun a b B => B.le a b) a p (graphSum F L G))
+FaithfulBorel.lean:4681:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:4744:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  e.toFun (e.invFun ?t)
+in the target expression
+  (product A E).le (e.toFun (e.invFun (A.bot, t))) (e.toFun B.top)
+
+A B : Order
+CA : CountableBoolean A
+CB : CountableBoolean B
+E : Order
+e : Iso B (product A E)
+p : B.carrier := e.invFun (A.bot, E.top)
+t : E.carrier
+h : (product A E).le (e.toFun (e.invFun (A.bot, t))) (e.toFun B.top)
+⊢ E.le t E.top
+FaithfulBorel.lean:4749:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  e.toFun (e.invFun ?t)
+in the target expression
+  (product A E).le (e.toFun x.val) (e.toFun (e.invFun (A.bot, E.top)))
+
+A B : Order
+CA : CountableBoolean A
+CB : CountableBoolean B
+E : Order
+e : Iso B (product A E)
+p : B.carrier := e.invFun (A.bot, E.top)
+upperE : ∀ (t : E.carrier), E.le t E.top
+x : (below CB p).carrier
+h : (product A E).le (e.toFun x.val) (e.toFun (e.invFun (A.bot, E.top)))
+⊢ (e.toFun x.val).fst = A.bot
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    x
+  has type
+    (below CB p).carrier
+  but is expected to have type
+    { x // B.le x p }
+  in the application
+    x.val
+FaithfulBorel.lean:4755:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  e.toFun (e.invFun ?t)
+in the target expression
+  (product A E).le (e.toFun (e.invFun (A.bot, t))) (e.toFun (e.invFun (A.bot, E.top)))
+
+A B : Order
+CA : CountableBoolean A
+CB : CountableBoolean B
+E : Order
+e : Iso B (product A E)
+p : B.carrier := e.invFun (A.bot, E.top)
+upperE : ∀ (t : E.carrier), E.le t E.top
+fst : ∀ (x : (below CB p).carrier), (e.toFun x.val).fst = A.bot
+f : (below CB p).carrier → E.carrier := fun x => (e.toFun x.val).snd
+t : E.carrier
+⊢ (product A E).le (e.toFun (e.invFun (A.bot, t))) (e.toFun (e.invFun (A.bot, E.top)))
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    (A.bot, t)
+  has type
+    A.carrier × E.carrier
+  but is expected to have type
+    (product A E).carrier
+  in the application
+    e.invFun (A.bot, t)
+FaithfulBorel.lean:4839:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:5353:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:5394:24: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FaithfulBorel.lean:5416:16: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
