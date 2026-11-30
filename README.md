@@ -1,6 +1,6 @@
 # Countable Boolean algebras are faithfully Borel complete
 
-This project formalizes the main result of *Boolean algebras are faithfully Borel complete*, by David Gonzalez, Matthew Harrison-Trainor, Antonio Montalbán, and Pierre Simon. The proof uses Lean 4.36.0 and its standard library. [Manuscript](BooleanAlgebrasFaithfullyBorelComplete.pdf)
+This project formalizes the main result of *Boolean algebras are faithfully Borel complete*, by David Gonzalez, Matthew Harrison-Trainor, Antonio Montalbán, and Pierre Simon. The proof uses Lean 4.36.0 and its standard library. The repository contains a draft manuscript, written by the authors: [Manuscript](BooleanAlgebrasFaithfullyBorelComplete.pdf). The formal Lean verification was generated from this manuscript by ChatGPT.
 
 ## The theorem
 
@@ -28,7 +28,3 @@ On Linux with `bubblewrap` installed, you can also run Lake Comparator on the gr
 ```sh
 lake comparator --config comparator.json
 ```
-
-## How the proof works
-
-The construction encodes embeddings between finite graphs in a countable monoid. A rigid form of Ketonen’s theorem represents monoid elements by Boolean algebras and represents addition by products. The graph map assembles these algebras into a one-point sum. Analytic separation then gives the Borel saturation property for invariant graph families. The model-class theorem follows by composing with a faithful coding of relational structures into graphs. [Lean proof](FaithfulBorel436.lean)
