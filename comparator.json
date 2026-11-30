@@ -1,6 +1,0 @@
-{
-  "challenge_module": "ComparatorChallenge",
-  "solution_module": "FaithfulBorel436",
-  "theorem_names": ["FaithfulBorel.booleanAlgebras_faithfullyBorelComplete"],
-  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
-}
