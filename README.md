@@ -17,7 +17,7 @@ The project also proves a theorem for arbitrary model classes. Every isomorphism
 
 ## Verify the proof
 
-With Lean and Lake installed, run the following command from the project root. The [toolchain file](lean-toolchain) pins Lean to version 4.36.0. All imports come from the project or the Lean distribution.
+With Lean and Lake installed, run the following command from the subfolder lean. The [toolchain file](lean-toolchain) pins Lean to version 4.36.0. All imports come from the project or the Lean distribution.
 
 ```sh
 lake build
